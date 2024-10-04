@@ -1,3 +1,5 @@
+John Durham Peters, Marvelous Clouds. Chapter: The Times and the Seasons
+
 The most memorable clock to me is the flower clock. When heard about calendar and time on class, my first impression is 24 solar terms which is  used to guide agriculture in ancient Chinese calendar, and the growth of the flowers could be followed through the 24 solar terms. When I saw the flower clock, I'm fascinated with its aethestic and the ideation of combining nature with time.
 
 ![06102014flowerclock](https://github.com/user-attachments/assets/33ca4431-823e-4365-86c0-834c870a7095)
