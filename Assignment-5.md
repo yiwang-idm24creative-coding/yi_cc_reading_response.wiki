@@ -1,0 +1,1 @@
+Reading response to Algorithms of Oppression by Safiya Umoja Noble 
